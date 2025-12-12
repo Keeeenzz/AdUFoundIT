@@ -29,7 +29,8 @@
                 android:hint="@string/search_items"
                 android:textColorHint="@color/light_blue"
                 android:textColor="@color/white"
-                android:background="@android:color/transparent"/>
+                android:background="@android:color/transparent"
+                android:importantForAutofill="no" />
 
             <ImageButton
                 android:id="@+id/btnSearch"
